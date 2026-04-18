@@ -12,8 +12,8 @@ class Auth extends StatelessWidget {
       body: StreamBuilder<User?>(
         stream: FirebaseAuth.instance.authStateChanges(),
         builder: (context, snapshot) {
-            print("AUTH STATE: ${snapshot.connectionState}");
-            print("USER: ${snapshot.data}");
+          print("AUTH STATE: ${snapshot.connectionState}");
+          print("USER: ${snapshot.data}");
 
           if (snapshot.hasData) {
             return Enter();

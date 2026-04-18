@@ -9,7 +9,7 @@ class Enter extends StatelessWidget {
       body: 
       Center(
         child: Container(
-          child: Text("hanane welcome"),
+          child: Text("this is a simple test"),
         ),
       )
       ,
